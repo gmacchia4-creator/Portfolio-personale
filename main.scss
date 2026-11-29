@@ -1,0 +1,41 @@
+// Variabili colori: se vuoi cambiare stile, modifica solo questi codici
+$colore-principale: #2563eb;
+$colore-sfondo: #f8fafc;
+$colore-testo: #1e293b;
+$colore-bianco: #ffffff;
+
+body {
+  background-color: $colore-sfondo;
+  color: $colore-testo;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+}
+
+// Annidamento (Nesting) per il menu
+.navbar-custom {
+  background-color: $colore-bianco;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+
+  .nav-link {
+    color: $colore-testo;
+    font-weight: 500;
+
+    &:hover {
+      color: $colore-principale;
+    }
+  }
+}
+
+// Griglia responsive per i progetti (CSS Grid)
+.griglia-progetti {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.card-progetto {
+  background: $colore-bianco;
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
